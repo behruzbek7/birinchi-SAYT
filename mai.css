@@ -1,0 +1,41 @@
+.container {
+    text-align: center;
+    color: rgb(229, 255, 0);
+    background-image: url(img/OIP\ \(3\).webp);
+}
+.container2{
+      color: rgb(255, 6, 6);
+    text-align: left;
+    background-image: url(img/1685643768_en-idei-club-p-fon-dlya-kompyuter-dizain-instagram-18\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30rem;
+    margin-bottom: px;
+}
+.container3{
+     color: rgb(74, 9, 255);
+    text-align: left;
+    background-image: url(img/OIP\ \(1\).webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30rem;
+    margin-bottom: 80px;
+}
+.container4{
+     color: rgb(2, 255, 128);
+    text-align: left;
+    background-image: url(img/OIP.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30rem;
+    margin-bottom: 80px;
+}
+.container5{
+     color: rgb(162, 0, 255);
+    text-align: left;
+    background-image: url(img/OIP\ \(2\).webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30rem;
+    margin-bottom: 80px;
+}
