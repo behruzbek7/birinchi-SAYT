@@ -24,7 +24,7 @@
 .container4{
      color: rgb(2, 255, 128);
     text-align: left;
-    
+    background-image: url(img/OIP.webp);
     background-repeat: no-repeat;
     background-size: cover;
     height: 30rem;
@@ -33,7 +33,7 @@
 .container5{
      color: rgb(162, 0, 255);
     text-align: left;
-    background-image: url(img/OIP\ \(2\).webp);
+   
     background-repeat: no-repeat;
     background-size: cover;
     height: 30rem;
