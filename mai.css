@@ -1,7 +1,7 @@
 .container {
     text-align: center;
     color: rgb(229, 255, 0);
-    background-image: url(img/OIP\ \(3\).webp);
+    background-image: url();
 }
 .container2{
       color: rgb(255, 6, 6);
@@ -37,5 +37,5 @@
     background-repeat: no-repeat;
     background-size: cover;
     height: 30rem;
-    margin-bottom: px;
+    margin-bottom:90px;
 }
